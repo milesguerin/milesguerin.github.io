@@ -31,6 +31,17 @@ header p a:first-child {
   margin-top: 0;
 }
 
+header .sidebar-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+header .sidebar-links a {
+  display: inline-block;
+  margin-top: 0;
+}
+
 footer {
   display: none;
 }

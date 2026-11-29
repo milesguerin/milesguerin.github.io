@@ -1,5 +1,5 @@
 title: Miles Guerin
-description: '<a href="https://www.linkedin.com/in/milesguerin/" target="_blank" rel="noopener">LinkedIn</a><br>Email: milesguerin (at) gmail (dot) com'
+description: '<span class="sidebar-links"><a href="https://www.linkedin.com/in/milesguerin/" target="_blank" rel="noopener">LinkedIn</a><a href="/files/Guerin_CV.pdf" target="_blank" rel="noopener">CV</a></span><br>Email: milesguerin (at) gmail (dot) com'
 theme: jekyll-theme-minimal
 logo: /files/headshot.png
 show_downloads: false
